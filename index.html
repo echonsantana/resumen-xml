@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML y Programación - Edidson Rodriguez</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header con información personal -->
+    <header>
+        <div class="container">
+            <div class="profile-header">
+                
+                <div class="profile-info">
+                    <h1>XML: eXtensible Markup Language</h1>
+                    <p class="matricula">Resumen de XML y su uso</p>
+            </div>
+        </div>
+    </header>
+    
+    <div class="container main-content">
+        <!-- Sección de XML -->
+        <section id="xml-content">
+            <p class="subtitle">Resumen completo sobre XML y sus aplicaciones</p>
+            
+            <div class="content-section">
+                <h3>¿Qué es XML?</h3>
+                <p>XML (eXtensible Markup Language) es un lenguaje de marcado que define un conjunto de reglas para la codificación de documentos de forma que sea legible tanto para humanos como para máquinas.</p>
+                <p>Fue desarrollado por el World Wide Web Consortium (W3C) a finales de los años 90 y se ha convertido en un estándar ampliamente utilizado para el intercambio de datos entre sistemas.</p>
+                
+                <h4>Características principales de XML</h4>
+                <ul>
+                    <li><strong>Extensible:</strong> Permite crear etiquetas personalizadas según las necesidades</li>
+                    <li><strong>Auto-descriptivo:</strong> La estructura y el significado de los datos están contenidos en el documento</li>
+                    <li><strong>Independiente de plataforma:</strong> Puede ser utilizado en cualquier sistema operativo</li>
+                    <li><strong>Legible:</strong> Los humanos pueden leer y entender fácilmente el contenido</li>
+                    <li><strong>Jerárquico:</strong> Los datos se organizan en una estructura de árbol</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h3>Estructura básica de XML</h3>
+                <p>Un documento XML está compuesto por elementos, atributos y texto. La estructura básica incluye:</p>
+                
+                <div class="code-container">
+                    <span class="xml-tag">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br>
+                    <span class="xml-comment">&lt;!-- Esto es un comentario en XML --&gt;</span><br>
+                    <span class="xml-tag">&lt;libro</span> <span class="xml-attribute">categoria</span>=<span class="xml-value">"ficcion"</span><span class="xml-tag">&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;titulo&gt;</span>Cien años de soledad<span class="xml-tag">&lt;/titulo&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;autor&gt;</span>Gabriel García Márquez<span class="xml-tag">&lt;/autor&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;año&gt;</span>1967<span class="xml-tag">&lt;/año&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;precio</span> <span class="xml-attribute">moneda</span>=<span class="xml-value">"USD"</span><span class="xml-tag">&gt;</span>15.99<span class="xml-tag">&lt;/precio&gt;</span><br>
+                    <span class="xml-tag">&lt;/libro&gt;</span>
+                </div>
+                
+                <h4>Componentes principales:</h4>
+                <ul>
+                    <li><strong>Declaración XML:</strong> Especifica la versión y codificación del documento</li>
+                    <li><strong>Elementos:</strong> Unidades básicas que contienen datos (ej: &lt;titulo&gt;)</li>
+                    <li><strong>Atributos:</strong> Información adicional sobre elementos (ej: categoria="ficcion")</li>
+                    <li><strong>Texto:</strong> Contenido dentro de los elementos</li>
+                    <li><strong>Comentarios:</strong> Texto ignorado por el procesador</li>
+                </ul>
+            </div>
+
+            <div class="content-section">
+                <h3>Usos principales de XML</h3>
+                <p>XML se utiliza en una amplia variedad de aplicaciones y contextos:</p>
+                
+                <div class="example-grid">
+                    <div class="example-card">
+                        <div class="example-title">Intercambio de datos</div>
+                        <p>XML permite que aplicaciones diferentes compartan información de forma estructurada, independientemente de sus plataformas o lenguajes de programación.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <div class="example-title">Almacenamiento de configuración</div>
+                        <p>Muchas aplicaciones utilizan archivos XML para guardar configuraciones y preferencias del usuario.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <div class="example-title">Web Services</div>
+                        <p>Protocolos como SOAP utilizan XML para estructurar mensajes entre servicios web.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <div class="example-title">Formatos de documentos</div>
+                        <p>Formatos como Office Open XML (docx, xlsx) y OpenDocument (odt) están basados en XML.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <div class="example-title">Bases de datos nativas XML</div>
+                        <p>Algunos sistemas de bases de datos están diseñados específicamente para almacenar y consultar datos XML.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <div class="example-title">Sindicación de contenidos</div>
+                        <p>Formatos como RSS y Atom utilizan XML para distribuir contenido actualizado frecuentemente.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>Ejemplos de XML en diferentes contextos</h3>
+                
+                <h4>1. Configuración de aplicación</h4>
+                <div class="code-container">
+                    <span class="xml-tag">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br>
+                    <span class="xml-tag">&lt;configuracion&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;base_de_datos&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;servidor&gt;</span>localhost<span class="xml-tag">&lt;/servidor&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;puerto&gt;</span>3306<span class="xml-tag">&lt;/puerto&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;usuario&gt;</span>admin<span class="xml-tag">&lt;/usuario&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;contrasena&gt;</span>secreta<span class="xml-tag">&lt;/contrasena&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;/base_de_datos&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;interfaz&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;tema&gt;</span>oscuro<span class="xml-tag">&lt;/tema&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;idioma&gt;</span>es<span class="xml-tag">&lt;/idioma&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;/interfaz&gt;</span><br>
+                    <span class="xml-tag">&lt;/configuracion&gt;</span>
+                </div>
+                
+                <h4>2. Datos de contacto</h4>
+                <div class="code-container">
+                    <span class="xml-tag">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br>
+                    <span class="xml-tag">&lt;contactos&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;contacto</span> <span class="xml-attribute">id</span>=<span class="xml-value">"1"</span><span class="xml-tag">&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;nombre&gt;</span>María González<span class="xml-tag">&lt;/nombre&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;telefono</span> <span class="xml-attribute">tipo</span>=<span class="xml-value">"casa"</span><span class="xml-tag">&gt;</span>555-1234<span class="xml-tag">&lt;/telefono&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;telefono</span> <span class="xml-attribute">tipo</span>=<span class="xml-value">"movil"</span><span class="xml-tag">&gt;</span>555-5678<span class="xml-tag">&lt;/telefono&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;email&gt;</span>maria@ejemplo.com<span class="xml-tag">&lt;/email&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;/contacto&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;contacto</span> <span class="xml-attribute">id</span>=<span class="xml-value">"2"</span><span class="xml-tag">&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;nombre&gt;</span>Carlos López<span class="xml-tag">&lt;/nombre&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;telefono</span> <span class="xml-attribute">tipo</span>=<span class="xml-value">"trabajo"</span><span class="xml-tag">&gt;</span>555-8765<span class="xml-tag">&lt;/telefono&gt;</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="xml-tag">&lt;email&gt;</span>carlos@empresa.com<span class="xml-tag">&lt;/email&gt;</span><br>
+                    &nbsp;&nbsp;<span class="xml-tag">&lt;/contacto&gt;</span><br>
+                    <span class="xml-tag">&lt;/contactos&gt;</span>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>Ventajas y desventajas de XML</h3>
+                
+                <div class="comparison-grid">
+                    <div class="comparison-card advantage">
+                        <div class="comparison-title">✅ Ventajas</div>
+                        <ul>
+                            <li>Formato legible y comprensible</li>
+                            <li>Independiente de plataforma y lenguaje</li>
+                            <li>Estructura jerárquica clara</li>
+                            <li>Extensible y flexible</li>
+                            <li>Ampliamente soportado</li>
+                            <li>Permite validación de datos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="comparison-card disadvantage">
+                        <div class="comparison-title">❌ Desventajas</div>
+                        <ul>
+                            <li>Puede ser verboso y ocupar mucho espacio</li>
+                            <li>Procesamiento más lento que formatos binarios</li>
+                            <li>Curva de aprendizaje para tecnologías relacionadas</li>
+                            <li>No es eficiente para datos muy grandes</li>
+                            <li>Puede ser complejo para estructuras simples</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de información personal -->
+        <section id="personal-info">
+            <h2>Información del Estudiante</h2>
+            
+            <div class="personal-grid">
+                <div class="personal-card">
+                    <div class="personal-icon">👤</div>
+                    <div class="personal-content">
+                        <h3>Nombre Completo</h3>
+                        <p>Edidson Rodriguez</p>
+                    </div>
+                </div>
+                
+                <div class="personal-card">
+                    <div class="personal-icon">🎓</div>
+                    <div class="personal-content">
+                        <h3>Matrícula</h3>
+                        <p>100053133    </p>
+                    </div>
+                </div>
+                
+                <div class="personal-card">
+                    <div class="personal-icon">📚</div>
+                    <div class="personal-content">
+                        <h3>Materia</h3>
+                        <p>Laboratorio de Programación III</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Edidson Rodriguez - Matrícula: 100053133 - Laboratorio de Programación III</p>
+        </div>
+    </footer>
+</body>
+</html>
